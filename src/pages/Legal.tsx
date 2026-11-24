@@ -9,7 +9,7 @@ const SMS_LINKS = [
 const content: Record<LegalPage, { title: string; updated: string; sections: { heading: string; body: string; links?: { label: string; href: string }[] }[] }> = {
   privacy: {
     title: 'Privacy Policy',
-    updated: 'November 6, 2026',
+    updated: 'November 24, 2026',
     sections: [
       {
         heading: '1. Information We Collect',
@@ -29,26 +29,31 @@ const content: Record<LegalPage, { title: string; updated: string; sections: { h
         body: 'The iOS and Android apps open your church\'s ChurchGeniusPro account. The app asks for device permissions only when you use the feature that needs them: the camera or photo library to scan checks, forms and pictures; the microphone for voice entry; notifications for reminders and assignments; and Face ID, Touch ID or fingerprint sign-in, which is handled by your device — ChurchGeniusPro never receives biometric data. Before an AI feature sends anything to OpenAI, the app shows a notice and asks for your agreement. The app contains no advertising and does not track you across other companies\' apps or websites.',
       },
       {
-        heading: '5. Children\'s Data',
+        heading: '5. Cookies',
+        body: 'The ChurchGeniusPro app and church accounts (churchgeniuspro.net, and the iOS and Android apps) use only essential first-party cookies to sign you in and keep your account secure — no advertising, analytics or tracking cookies. This public website (churchgeniuspro.com) uses the Google tag for Google Ads to measure our ad campaigns; it is never loaded inside the app. See our Cookie Policy for details.',
+        links: [{ label: 'Cookie Policy', href: '/cookies' }],
+      },
+      {
+        heading: '6. Children\'s Data',
         body: 'Children\'s profiles (including medical notes used for check-in) are protected with role-based access and are visible only to authorized staff and guardians your church designates. We process children\'s data solely on behalf of your church. The Kids Portal sign-in is available only to children aged 13 or older according to the church\'s records.',
       },
       {
-        heading: '6. Security',
+        heading: '7. Security',
         body: 'We use industry-standard encryption in transit and at rest, role-based access controls, and optional network-restricted (Wi-Fi-only) pages for sensitive functions like check-in and temporary logins.',
         links: [{ label: 'Security & Technology — how ChurchGeniusPro protects your church', href: '/security' }],
       },
       {
-        heading: '7. Text Messages (SMS)',
+        heading: '8. Text Messages (SMS)',
         body: 'Churches that use ChurchGeniusPro can send text messages, such as event and service reminders, RSVP confirmations, volunteer schedules and children\'s ministry pickup alerts, to people who have agreed to receive them. We collect a mobile phone number and the person\'s SMS consent only to deliver those messages. Mobile phone numbers and SMS opt-in consent are never sold, rented, or shared with third parties or affiliates for their marketing or promotional purposes. Text-messaging opt-in data and consent are not shared with any third party, except the service providers (such as our SMS delivery provider) that send messages on our behalf. Reply STOP to any message to stop receiving texts, or HELP for help. Message and data rates may apply.',
         links: SMS_LINKS,
       },
       {
-        heading: '8. Deleting Your Account',
+        heading: '9. Deleting Your Account',
         body: 'Member Portal: open Settings and choose Delete my account. Your login is deleted immediately; your church keeps its own membership and giving records, which it needs for its accounts. Staff: open Account & Privacy and choose Delete my login. Your login and your contact details on it are deleted immediately; records you entered for the church keep your name. Whole church: the church login or a SuperAdmin opens Account & Privacy and requests deletion; after the request is confirmed from the church\'s registered email, every record of the church is deleted within 30 days. ChurchGenius LLC keeps its own invoices and payment records for the church\'s subscription as tax records. Copies in database backups are removed as those backups expire. Stripe and Plaid keep their own records under their terms.',
         links: [{ label: 'Account deletion — step by step', href: 'https://churchgeniuspro.net/account-deletion' }],
       },
       {
-        heading: '9. Your Rights',
+        heading: '10. Your Rights',
         body: 'You may access, correct, export, or delete your data at any time. Contact privacy@churchgeniuspro.com for data requests, and we will respond within 30 days.',
       },
     ],
