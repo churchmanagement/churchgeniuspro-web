@@ -1,11 +1,15 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { MessageCircle, Send, Sparkles, X } from 'lucide-react';
+import { Headset, MessageCircle, Send, Sparkles, X } from 'lucide-react';
+import { LIVE_CHAT_ENABLED, openLiveChat } from '../lib/tawk';
 
 /**
  * AI live chat assistant. Questions are answered by a Claude-powered Azure
  * Function (/api/chat) grounded in the ChurchGeniusPro user manual, pricing,
  * and feature documentation. See api/src/functions/chat.js.
+ *
+ * Visitors who want a person can switch to live chat (tawk.to); see
+ * src/lib/tawk.ts. That button only shows when tawk.to is configured.
  */
 
 interface ChatMessage {
@@ -30,6 +34,7 @@ export default function ChatWidget() {
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<ChatMessage[]>([WELCOME]);
   const [busy, setBusy] = useState(false);
+  const [connecting, setConnecting] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -75,6 +80,27 @@ export default function ChatWidget() {
     }
   }
 
+  async function talkToPerson() {
+    if (connecting) return;
+    setConnecting(true);
+    try {
+      await openLiveChat();
+      // tawk.to's window takes over; close ours so the two don't overlap.
+      setOpen(false);
+    } catch {
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: 'assistant',
+          content:
+            'Sorry — live chat could not be opened just now. Please email support@churchgeniuspro.com and we will reply as soon as we can.',
+        },
+      ]);
+    } finally {
+      setConnecting(false);
+    }
+  }
+
   return (
     <>
       {/* Launcher */}
@@ -109,6 +135,17 @@ export default function ChatWidget() {
                 <p className="text-sm font-bold">ChurchGeniusPro Assistant</p>
                 <p className="text-xs text-brand-100">AI-powered · answers in seconds</p>
               </div>
+              {LIVE_CHAT_ENABLED && (
+                <button
+                  type="button"
+                  onClick={() => void talkToPerson()}
+                  disabled={connecting}
+                  className="ml-auto flex shrink-0 items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-white/25 disabled:opacity-60"
+                >
+                  <Headset className="h-4 w-4" aria-hidden="true" />
+                  {connecting ? 'Connecting…' : 'Talk to a person'}
+                </button>
+              )}
             </div>
 
             {/* Messages */}
