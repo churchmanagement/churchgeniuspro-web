@@ -26,8 +26,17 @@ export const featuredVideo: SiteVideo = {
   isShort: false,
 };
 
+/** Pastor's Corner reel (Dec 2026) — shown on the home page. */
+export const pastorsCornerVideo: SiteVideo = {
+  id: 'wUrjkx1a4PU',
+  title: "Pastor's Corner",
+  topic: 'Ministry',
+  isShort: true,
+};
+
 /** Latest Shorts from the channel, newest first. */
 export const shorts: SiteVideo[] = [
+  pastorsCornerVideo,
   { id: 'iPJEUQaE8E8', title: 'Help Center', topic: 'Support', isShort: true },
   { id: 'dH3oAXGy50M', title: 'Groups', topic: 'People', isShort: true },
   { id: 'bw4q2N9Sj3k', title: 'Follow Ups', topic: 'Ministry', isShort: true },
@@ -112,6 +121,11 @@ export const demoLibrary: DemoVideo[] = [
     description: 'A light-hearted look at life before and after ChurchGeniusPro.',
   },
   // People & Ministry
+  {
+    ...pastorsCornerVideo,
+    category: 'People & Ministry',
+    description: 'A free AI tool for pastors: sermon preparation, Bible research, presentations and a preaching calendar.',
+  },
   {
     id: 'dH3oAXGy50M',
     title: 'Groups',
