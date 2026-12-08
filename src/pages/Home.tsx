@@ -16,6 +16,7 @@ import BlackFridayBanner from '../components/promo/BlackFridayBanner';
 import { useBlackFridayLive } from '../data/promo';
 import DemoSection from '../components/home/DemoSection';
 import GeniusAssistant from '../components/home/GeniusAssistant';
+import PastorsCornerShowcase from '../components/home/PastorsCornerShowcase';
 import AISearchShowcase from '../components/home/AISearchShowcase';
 import NewAIFeatures from '../components/home/NewAIFeatures';
 import CustomizationCommitment from '../components/home/CustomizationCommitment';
@@ -96,6 +97,7 @@ export default function Home() {
       <Hero compactTop={showBlackFriday} />
 
       {/* Genius Assistant — new, right under the hero */}
+      <PastorsCornerShowcase />
       <GeniusAssistant />
 
       {/* AI Highlights */}
