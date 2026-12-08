@@ -3,7 +3,13 @@ import { Link } from 'react-router-dom';
 import { Check, Sparkles, Star } from 'lucide-react';
 import { SectionHeading, Reveal } from '../components/ui/Section';
 import CTASection from '../components/ui/CTASection';
-import { compareColumns, compareRows, compareLastVerified, type CompareRow } from '../data/content';
+import {
+  compareColumns,
+  compareRows,
+  compareLastVerified,
+  compareRecheckNote,
+  type CompareRow,
+} from '../data/content';
 import { compareVsPages } from '../data/compareVs';
 
 function Cell({ value }: { value: boolean | string }) {
@@ -61,7 +67,7 @@ export default function Compare() {
               Compare
             </span>
             <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
-              One platform vs. <span className="gradient-text">a patchwork of tools</span>
+              One platform, <span className="gradient-text">feature by feature</span>
             </h1>
             <p className="mt-5 text-lg text-slate-600">
               An honest, feature-by-feature look at how ChurchGeniusPro compares with
@@ -69,7 +75,7 @@ export default function Compare() {
               provider&rsquo;s official public information.
             </p>
             <p className="mt-3 text-sm text-slate-500">
-              Comparison information last verified: {compareLastVerified}
+              Comparison information last verified: {compareLastVerified}. {compareRecheckNote}
             </p>
           </motion.div>
         </div>
@@ -133,6 +139,28 @@ export default function Compare() {
               </div>
             </div>
           </Reveal>
+
+          {/* Providers not in the table that also include accounting */}
+          <p className="mx-auto mt-6 max-w-4xl text-left text-sm text-slate-600">
+            Some providers not shown in this table also include church accounting, among them{' '}
+            <Link to="/compare/churchtrac" className="font-medium text-brand-600 hover:underline">
+              ChurchTrac
+            </Link>{' '}
+            and{' '}
+            <a
+              href="https://www.acstechnologies.com/solutions/accounting"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-brand-600 hover:underline"
+            >
+              Realm by ACS Technologies
+            </a>
+            . Payroll is included in our Pro plan at no extra charge; see our{' '}
+            <Link to="/pricing" className="font-medium text-brand-600 hover:underline">
+              Pricing page
+            </Link>
+            .
+          </p>
 
           {/* Legend */}
           <div className="mx-auto mt-6 max-w-4xl rounded-2xl border border-slate-100 bg-slate-50/60 p-5 text-left">

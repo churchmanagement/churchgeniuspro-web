@@ -135,7 +135,7 @@ export const compareVsPages: CompareVsPage[] = [
       {
         feature: 'AI features',
         cgp: 'Pro plan',
-        them: 'AI list builder; ChatGPT/Claude connector',
+        them: 'Ask AI (read-only); AI list builder; ChatGPT/Claude connector',
         src: 'https://www.planningcenter.com/ai',
       },
       {
@@ -174,12 +174,16 @@ export const compareVsPages: CompareVsPage[] = [
         text: 'A connector that lets AI assistants such as ChatGPT and Claude read data from several Planning Center products.',
         src: 'https://www.planningcenter.com/ai',
       },
+      {
+        text: 'Ask AI in the sidebar of every product answers questions about your account and how things work. Planning Center describes it as read-only (checked December 7, 2026).',
+        src: 'https://www.planningcenter.com/ai',
+      },
     ],
     ourDifferences: [
       'Accounting is part of the Standard and Pro plans — income, expenses, fund reports, pledges, and bank sync — so gifts post to the books in the same system. Planning Center’s official materials describe CSV export rather than an accounting ledger.',
       'Payroll is included in Pro: employee records, payroll runs, a payroll register with tax liability, and a year-end W-2 export.',
       'One plan price covers people, giving, check-in, worship planning, and communication, instead of separate per-product subscriptions.',
-      'On Pro, a built-in assistant takes typed or spoken requests and reads photographed checks and documents into entries.',
+      'On Pro, a built-in assistant takes typed or spoken requests, creates the records for you to confirm, and reads photographed checks and documents into entries. Planning Center’s Ask AI answers questions and does not make changes.',
     ],
     chooseThem:
       'You want to start with a free database and add individual products over time, you rely on native iPhone and Android apps, or your worship team wants a dedicated service-planning product.',
@@ -610,7 +614,7 @@ export const compareVsPages: CompareVsPage[] = [
       },
       {
         text: 'Published accounting tools include budgets with budget-vs-actual reports, bank reconciliation, and check printing.',
-        src: 'https://www.churchtrac.com/features/church-accounting',
+        src: 'https://www.churchtrac.com/support/accounting/using-the-register-and-entering-transactions',
       },
       {
         text: 'A Church Connect app on iOS and Android, free with every subscription, plus a worship app.',

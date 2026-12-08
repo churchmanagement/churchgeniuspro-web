@@ -507,6 +507,10 @@ export interface CompareRow {
  */
 export const compareLastVerified = 'October 10, 2026';
 
+/** Cells re-checked after `compareLastVerified`, shown under the table. */
+export const compareRecheckNote =
+  'Planning Center AI rows re-checked December 7, 2026 against planningcenter.com/ai.';
+
 export const compareColumns = [
   'ChurchGeniusPro',
   'Breeze ChMS',
@@ -596,14 +600,14 @@ export const compareRows: CompareRow[] = [
     feature: 'Genius Assistant: built-in AI assistant you can type, speak or converse with',
     cgp: true,
     breeze: false,
-    planningCenter: 'AI tools + integration',
+    planningCenter: 'Ask AI in each product (read-only)',
     tithely: 'Some AI tools',
   },
   {
     feature: 'AI Search: ask questions about your church records in plain English',
     cgp: true,
     breeze: false,
-    planningCenter: 'Via AI integration',
+    planningCenter: 'Ask AI (read-only)',
     tithely: 'AI insights',
   },
   {
@@ -649,7 +653,7 @@ export const compareRows: CompareRow[] = [
     tithely: true,
   },
   {
-    feature: 'Church management & accounting in one platform',
+    feature: 'Church management, accounting & payroll in one platform',
     cgp: true,
     breeze: false,
     planningCenter: false,
