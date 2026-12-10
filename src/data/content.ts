@@ -92,7 +92,7 @@ export const pricingPlans: PricingPlan[] = [
           'Bank Sync (up to 3 accounts)',
           'Pledges',
           'Online Giving',
-          'Reports',
+          'Reports, Report Builder & QuickBooks Export',
           'and more',
         ],
       },
@@ -130,7 +130,7 @@ export const pricingPlans: PricingPlan[] = [
           'Bank Sync',
           'Pledges',
           'Online Giving',
-          'Reports',
+          'Reports, Report Builder & QuickBooks Export',
           'Check Scanning',
           'and more',
         ],
@@ -509,7 +509,7 @@ export const compareLastVerified = 'October 10, 2026';
 
 /** Cells re-checked after `compareLastVerified`, shown under the table. */
 export const compareRecheckNote =
-  'Planning Center AI rows re-checked December 7, 2026 against planningcenter.com/ai.';
+  'Planning Center AI rows re-checked December 7, 2026 against planningcenter.com/ai. QuickBooks row checked December 10, 2026 against each provider’s official help pages.';
 
 export const compareColumns = [
   'ChurchGeniusPro',
@@ -581,6 +581,13 @@ export const compareRows: CompareRow[] = [
     breeze: false,
     planningCenter: false,
     tithely: false,
+  },
+  {
+    feature: 'Sending records to QuickBooks',
+    cgp: 'QuickBooks Online export file (income & expenses)',
+    breeze: 'QuickBooks Desktop extension (contributions)',
+    planningCenter: 'CSV export',
+    tithely: 'QuickBooks Online integration (giving deposits)',
   },
   {
     feature: 'Payroll',

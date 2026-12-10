@@ -18,7 +18,7 @@ export default function PastorsCornerShowcase() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:px-8">
         <Reveal>
           <span className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-700">
-            <Sparkles className="h-4 w-4" aria-hidden="true" /> New for pastors
+            <Sparkles className="h-4 w-4" aria-hidden="true" /> For pastors
           </span>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Pastor's Corner</h2>
           <p className="mt-3 text-lg text-slate-600">

@@ -44,6 +44,10 @@ const strengths = [
   'Accounting included in Standard and Pro, with payroll and check scanning on Pro — connected to your member and giving records',
   'Sunday School tools with automatic exams and grading',
   'Members, events, worship planning, kids check-in & giving managed in one system with one login',
+  'Pastor’s Corner — a free AI tool for sermon writing, Bible research, slides, and the preaching calendar',
+  'Report Builder with period-to-period comparisons and Excel download, plus a QuickBooks Online export',
+  'Volunteer auto-scheduling with decline-and-replace, background-check tracking, chord charts, and a CCLI usage report',
+  'Self-service data import with guided column matching, and free help moving your data',
   'Barcode & NFC temporary guest login and Wi-Fi-only private pages',
   'Free plan, free application setup, and a 2-month free trial',
 ];

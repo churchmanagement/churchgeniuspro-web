@@ -41,6 +41,23 @@ import {
   PieChart,
   UsersRound,
   KeyRound,
+  ScrollText,
+  Presentation,
+  FileSpreadsheet,
+  FileOutput,
+  Upload,
+  Merge,
+  ListChecks,
+  Languages,
+  LayoutDashboard,
+  Accessibility,
+  BadgeCheck,
+  Guitar,
+  CalendarClock,
+  Bookmark,
+  Palette,
+  MessageCircleReply,
+  Megaphone,
 } from 'lucide-react';
 
 export interface Feature {
@@ -100,6 +117,24 @@ export const featureCategories: FeatureCategory[] = [
         title: 'Follow-Up Management',
         description:
           'First-time visitors, prayer requests, and pastoral needs never fall through the cracks. Assign follow-ups, track progress, and see what is outstanding at a glance.',
+      },
+      {
+        icon: ListChecks,
+        title: 'Weekly Care List for Pastors',
+        description:
+          'One list each week of who may need a call or a visit: members who have missed recent services, first-time guests to welcome, and birthdays and anniversaries coming up. It can be emailed to you every Monday.',
+      },
+      {
+        icon: Merge,
+        title: 'Find & Merge Duplicate Members',
+        description:
+          'Spot people who were entered twice, choose which record to keep, see exactly what will move, and merge them with one confirmation.',
+      },
+      {
+        icon: Upload,
+        title: 'Self-Service Data Import',
+        description:
+          'Bring your people in from a spreadsheet yourself. Upload the file, match its columns to ChurchGeniusPro fields with guided suggestions, review the rows, and import — with an undo if something looks wrong.',
       },
     ],
   },
@@ -195,6 +230,18 @@ export const featureCategories: FeatureCategory[] = [
         description:
           'Every dollar stays connected to your accounting, from designated funds to campaign budgets.',
       },
+      {
+        icon: FileSpreadsheet,
+        title: 'Report Builder',
+        description:
+          'Build your own income, expense, and attendance reports, compare one period against another — this month against last, this year against last year — and download the result to Excel.',
+      },
+      {
+        icon: FileOutput,
+        title: 'QuickBooks Export',
+        description:
+          'Send your income and expenses to QuickBooks Online. Choose the dates, map your funds and purposes to QuickBooks accounts once, preview the totals, and download the file.',
+      },
     ],
   },
   {
@@ -236,6 +283,12 @@ export const featureCategories: FeatureCategory[] = [
         description:
           'The AI reads checks, bank statements, and membership forms from a photo, and fills in the data for you.',
       },
+      {
+        icon: Bookmark,
+        title: 'Saved Questions',
+        description:
+          'Save the requests you make often — “Record an income of $500 for Sunday offerings” — and bring one back with a click, change the details, and submit.',
+      },
     ],
   },
   {
@@ -271,6 +324,24 @@ export const featureCategories: FeatureCategory[] = [
         description:
           'Create polished certificates for baptisms, dedications, course completions, and volunteer service in moments — no design tool needed.',
       },
+      {
+        icon: MessageCircleReply,
+        title: 'Two-Way Texting on Your Own Number',
+        description:
+          'With a dedicated church number, replies to your texts arrive in a Text Inbox where staff can read and answer them. Dedicated numbers are set up on request.',
+      },
+      {
+        icon: Palette,
+        title: 'Drag-and-Drop Email Designer',
+        description:
+          'Build good-looking emails from blocks — headings, text, images, and buttons — and preview exactly what will be sent before it goes out.',
+      },
+      {
+        icon: Languages,
+        title: 'AI Drafting & Translation',
+        description:
+          'Draft, rewrite, shorten, or translate an announcement, email, or text with AI. You review and edit every word before anything is sent.',
+      },
     ],
   },
   {
@@ -305,6 +376,24 @@ export const featureCategories: FeatureCategory[] = [
         title: 'Smart Volunteer Assignment',
         description:
           'Match the right volunteers to the right roles based on availability and interests — so serving feels like a fit, not a chore.',
+      },
+      {
+        icon: CalendarClock,
+        title: 'Volunteer Auto-Scheduling',
+        description:
+          'Let the schedule fill itself fairly: people who have served least recently are suggested first, dates a volunteer has marked as unavailable are skipped, and when someone declines you get a suggested replacement.',
+      },
+      {
+        icon: BadgeCheck,
+        title: 'Background-Check Tracking',
+        description:
+          'Record where each volunteer’s background check stands and when it expires, get a reminder before it lapses, and mark roles that need a cleared check so only cleared volunteers are suggested for them. ChurchGeniusPro tracks the status — the check itself is run by your screening provider.',
+      },
+      {
+        icon: Guitar,
+        title: 'Chord Charts & CCLI Usage Report',
+        description:
+          'Keep chord charts with your songs, transpose them to any key, and download a song-usage report for your CCLI reporting.',
       },
     ],
   },
@@ -400,6 +489,59 @@ export const featureCategories: FeatureCategory[] = [
         title: 'Favorites & Quick Access',
         description:
           'Pin the pages and tools you use most for one-tap access, so your daily routine is always a click away.',
+      },
+      {
+        icon: LayoutDashboard,
+        title: 'A Home Screen for Each Role',
+        description:
+          'Pastors, administrators, and treasurers each open to a home screen and a set of Favorites that fit their work — and can change them at any time.',
+      },
+      {
+        icon: Accessibility,
+        title: 'Larger Text & Easier Reading',
+        description:
+          'Choose Standard, Large, or Larger text on each device, with clearer contrast and keyboard-friendly screens throughout.',
+      },
+    ],
+  },
+  {
+    id: 'pastors-corner',
+    icon: ScrollText,
+    name: 'Pastor’s Corner',
+    tagline: 'Sermon preparation in one place',
+    description:
+      'A free AI tool for pastors — write sermons, research Scripture, build your slides, and plan the preaching calendar, right inside ChurchGeniusPro.',
+    gradient: 'from-plum-600 to-brand-600',
+    features: [
+      {
+        icon: BookOpen,
+        title: 'Sermon Workspace',
+        description:
+          'Write and organize sermons, series, and notes in one place, with your passages and references alongside.',
+      },
+      {
+        icon: Sparkles,
+        title: 'AI for Preparation',
+        description:
+          'Get help with outlines, Bible research, and illustrations. Everything the AI drafts is yours to review and edit.',
+      },
+      {
+        icon: Presentation,
+        title: 'Sermon Slides & Handouts',
+        description:
+          'Turn a finished sermon into slides for Sunday, or a congregation handout with the main points, passages, and discussion questions.',
+      },
+      {
+        icon: Megaphone,
+        title: 'From Sermon to Bulletin, Newsletter & Social Posts',
+        description:
+          'Turn a sermon into a bulletin summary, a newsletter recap, or short social posts — drafted for you to edit before you share them.',
+      },
+      {
+        icon: CalendarDays,
+        title: 'Preaching Calendar',
+        description:
+          'Plan who preaches what, and when, weeks ahead.',
       },
     ],
   },

@@ -185,7 +185,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Everything included"
             title="One platform. Every part of church life."
-            subtitle="Nine complete toolkits — people, giving, accounting, AI, communication, events, ministries, security, and reporting — working together as one."
+            subtitle="Ten complete toolkits — people, giving, accounting, AI, communication, events, ministries, security, Pastor’s Corner, and reporting — working together as one."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {featureCategories.map((cat, i) => (
