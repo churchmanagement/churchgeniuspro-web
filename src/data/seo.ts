@@ -167,7 +167,7 @@ const guideRoutes: RouteMeta[] = [
     path: '/guides',
     title: 'Guides for Church Administrators | ChurchGeniusPro',
     description:
-      'Plain-English guides for church administrators: contribution statements, fund accounting, pastor pay, and Form 1099-NEC, each linked to official sources.',
+      'Plain-English church guides: year-end checklist, church taxes, giving statements, fund accounting, pastor pay, and 1099-NECs, each linked to official sources.',
   },
   ...guides.map((g) => ({
     path: `/guides/${g.slug}`,

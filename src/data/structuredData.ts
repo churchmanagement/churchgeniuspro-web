@@ -30,7 +30,10 @@ export function homeStructuredData() {
         url: `${SITE}/`,
         logo: `${SITE}/logo.png`,
         email: 'support@churchgeniuspro.com',
-        sameAs: ['https://www.youtube.com/@ChurchGeniusPro'],
+        sameAs: [
+          'https://www.youtube.com/@ChurchGeniusPro',
+          'https://www.g2.com/products/churchgeniuspro/reviews',
+        ],
       },
       {
         '@type': 'WebSite',

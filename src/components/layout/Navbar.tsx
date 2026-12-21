@@ -39,7 +39,7 @@ export default function Navbar() {
               <NavLink
                 to={link.path}
                 className={({ isActive }) =>
-                  `whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-medium transition-colors xl:px-4 ${
+                  `whitespace-nowrap rounded-full px-1.5 py-2 text-sm font-medium transition-colors xl:px-4 ${
                     isActive ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:text-brand-800'
                   }`
                 }

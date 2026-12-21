@@ -676,5 +676,6 @@ export const navLinks = [
   { name: 'Compare', path: '/compare' },
   { name: 'Our Story', path: '/about' },
   { name: 'Help Center', path: '/help' },
+  { name: 'Guides', path: '/guides' },
   { name: 'Support', path: '/support' },
 ];
