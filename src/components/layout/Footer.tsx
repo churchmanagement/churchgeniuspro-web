@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import BrandMark from '../ui/BrandMark';
 import { Mail, MapPin, Send, CheckCircle2 } from 'lucide-react';
 import { FaYoutube } from 'react-icons/fa6';
+import { SiG2 } from 'react-icons/si';
 import { submitContactForm } from '../../lib/contact';
 import GooglePlayBadge from '../ui/GooglePlayBadge';
 
@@ -46,7 +47,7 @@ const columns = [
     heading: 'Resources',
     links: [
       { name: 'Help Center', to: '/help' },
-      { name: 'Guides', to: '/guides' },
+      { name: 'Blog & Guides', to: '/guides' },
       { name: 'Video Tutorials', to: '/support#videos' },
       { name: 'FAQ', to: '/support#faq' },
     ],
@@ -62,10 +63,12 @@ const columns = [
   },
 ];
 
-// Only accounts confirmed to exist. Add Facebook / X / Instagram / LinkedIn here
-// (and to sameAs in src/data/structuredData.ts) once their real URLs are confirmed.
+// Only profiles confirmed to exist. Add Facebook / X / Instagram / LinkedIn /
+// Capterra here (and to sameAs in src/data/structuredData.ts) once their real
+// URLs are confirmed.
 const socials = [
   { icon: FaYoutube, label: 'ChurchGeniusPro on YouTube', href: 'https://www.youtube.com/@ChurchGeniusPro' },
+  { icon: SiG2, label: 'ChurchGeniusPro on G2', href: 'https://www.g2.com/products/churchgeniuspro/reviews' },
 ];
 
 export default function Footer() {

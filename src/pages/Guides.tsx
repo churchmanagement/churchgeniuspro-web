@@ -1,7 +1,17 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Clock, ExternalLink, Info } from 'lucide-react';
 import CTASection from '../components/ui/CTASection';
-import { guides, getGuide, guidesUpdatedLabel, type Guide } from '../data/guides';
+import { guides, getGuide, type Guide } from '../data/guides';
+
+/** "2026-12-21" → "December 21, 2026" (UTC, so prerender and browser agree). */
+function formatReviewDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+}
 import { SITE } from '../data/seo';
 import NotFound from './NotFound';
 
@@ -167,7 +177,7 @@ function GuideArticle({ guide }: { guide: Guide }) {
               <Info className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
               <p>
                 General information based on the official sources listed below, reviewed{' '}
-                {guidesUpdatedLabel}. It is not tax, legal, or accounting advice — rules change, so
+                {formatReviewDate(guide.dateModified)}. It is not tax, legal, or accounting advice — rules change, so
                 confirm your church’s situation with a qualified professional.
               </p>
             </div>

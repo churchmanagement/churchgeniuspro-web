@@ -40,8 +40,6 @@ export interface Guide {
   related: RelatedLink[];
 }
 
-export const guidesUpdatedLabel = 'October 11, 2026';
-
 export const guides: Guide[] = [
   // ------------------------------------------------ contribution statements
   {
@@ -540,6 +538,260 @@ export const guides: Guide[] = [
       },
     ],
   },
+  // ------------------------------------------------------ year-end checklist
+  {
+    slug: 'church-year-end-checklist',
+    title: 'Church Year-End Checklist for 2026 | ChurchGeniusPro',
+    metaDescription:
+      'A church year-end checklist: giving statements, W-2s, 1099-NECs and Form 941 by February 1, 2027, the pastor’s housing allowance, and closing the books.',
+    h1: 'The church year-end checklist: what to do before and after December 31',
+    summary:
+      'Most of a church’s year-end paperwork lands in one window: giving statements, Forms W-2, Forms 1099-NEC, and the fourth-quarter Form 941 are all due at the end of January. For the 2026 tax year that date is February 1, 2027, because January 31 falls on a Sunday. Here is everything in order, with the official source for each item.',
+    datePublished: '2026-12-21',
+    dateModified: '2026-12-21',
+    readingMinutes: 7,
+    sections: [
+      {
+        heading: 'Before December 31: record every gift in the right year',
+        paragraphs: [
+          'Year-end giving is heavy, and the date a gift counts for matters to the donor. IRS Publication 526 sets the rules donors follow, and your records should match them:',
+        ],
+        bullets: [
+          'A check counts on the date the donor mails it, so a check postmarked December 31 belongs to that year even if it arrives in January.',
+          'A gift charged to a credit card counts in the year of the charge.',
+          'A gift made by text message and billed to the donor’s phone account counts in the year the text was sent.',
+          'A gift from a pay-by-phone bank account counts on the date the bank pays it.',
+        ],
+      },
+      {
+        heading: 'Before December 31: designate next year’s housing allowance',
+        paragraphs: [
+          'A minister’s housing allowance must be officially designated before it is paid. If your pastor’s first paycheck of 2027 will include one, have the board or council approve the 2027 amount — and record it in the minutes — before that paycheck goes out. Our guide to paying your pastor explains the limits and how the allowance is taxed.',
+        ],
+      },
+      {
+        heading: 'Before December 31: collect missing W-9s',
+        paragraphs: [
+          'If you paid an independent contractor — a guest speaker, a musician, a cleaning or repair business — you will need their name, address, and taxpayer identification number for Form 1099-NEC. It is far easier to collect a Form W-9 now than in late January. For payments made in 2026, the 1099-NEC threshold is $2,000 (it was $600 before 2026).',
+        ],
+      },
+      {
+        heading: 'By February 1, 2027: giving statements',
+        paragraphs: [
+          'Donors need a written acknowledgment for any single gift of $250 or more before they file their tax return, and the IRS notes that charities usually send them by January 31. One annual statement listing every gift covers this. Our contribution statement guide has the full list of what each statement must say, including the goods-or-services wording.',
+        ],
+      },
+      {
+        heading: 'By February 1, 2027: Forms W-2 and W-3',
+        paragraphs: [
+          'For 2026 wages, the IRS instructions set February 1, 2027 as the deadline both to give employees their copies of Form W-2 and to file Copy A with Form W-3 at the Social Security Administration. A few church-specific points:',
+        ],
+        bullets: [
+          'Pastors who are paid as employees get a W-2 like any other employee.',
+          'For a minister’s ministerial pay, leave the Social Security and Medicare wage boxes (3 and 5) blank, because those wages are not subject to FICA.',
+          'You may report a minister’s housing or utilities allowance in box 14a. For 2026 the old box 14 is split into 14a and 14b.',
+          'If you file 10 or more information returns in total for the year — W-2s and 1099s counted together — you must file them electronically.',
+        ],
+      },
+      {
+        heading: 'By February 1, 2027: Forms 1099-NEC',
+        paragraphs: [
+          'Form 1099-NEC is normally due January 31, both to the contractor and to the IRS. When a due date falls on a weekend or legal holiday, the IRS moves it to the next business day, which for 2026 forms is Monday, February 1, 2027. The 10-return electronic filing rule above applies here too. Our Form 1099-NEC guide covers who gets one and the common exceptions.',
+        ],
+      },
+      {
+        heading: 'By February 1, 2027: fourth-quarter Form 941',
+        paragraphs: [
+          'A church with employees reports withheld income tax — and Social Security and Medicare for non-minister staff — on Form 941 each quarter. The October–December return is due January 31, which moves to February 1, 2027 this year. If you deposited all of the quarter’s taxes on time, you may file by February 10. (Churches that the IRS has told to file the annual Form 944 instead file that.)',
+          'Churches are not liable for federal unemployment tax (FUTA), so most churches do not file Form 940. Check your state’s unemployment insurance rules separately.',
+        ],
+      },
+      {
+        heading: 'Closing the books',
+        paragraphs: ['The tax forms are the deadline-driven part. The bookkeeping is what makes them accurate:'],
+        bullets: [
+          'Reconcile every bank account through December 31.',
+          'Check that every gift is assigned to a donor and to the right fund, especially designated and restricted gifts.',
+          'Review each fund’s ending balance, and carry restricted balances forward rather than spending them on general costs.',
+          'Run a full-year income and expense report for the board, compared with the budget.',
+          'Keep the year’s records. The IRS suggests keeping records of revenue and expenses for at least four years after the related return is filed.',
+        ],
+      },
+      {
+        heading: 'Later in the year: Form 990-T, if it applies',
+        paragraphs: [
+          'Churches do not file Form 990. A church with $1,000 or more of gross income from an unrelated business — paid advertising or a public parking lot, for example — files Form 990-T, due the 15th day of the 5th month after its year ends (May 15 for a calendar year, moved to the next business day when it falls on a weekend). Our guide to whether churches pay taxes explains what counts.',
+        ],
+      },
+      {
+        heading: 'How ChurchGeniusPro helps',
+        paragraphs: [
+          'In ChurchGeniusPro, every gift is recorded with its donor, fund, and date, and administrators can generate giving statements for every donor and email or print them. Expenses are recorded with the vendor and an attached receipt, which makes the 1099-NEC list easy to pull. On the Pro plan, payroll keeps a payroll register and exports W-2 data, and income and expenses can be exported to QuickBooks Online for your accountant.',
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: 'IRS: General Instructions for Forms W-2 and W-3 (2026)',
+        url: 'https://www.irs.gov/instructions/iw2w3',
+      },
+      {
+        name: 'IRS: Instructions for Form 941',
+        url: 'https://www.irs.gov/instructions/i941',
+      },
+      {
+        name: 'IRS: General Instructions for Certain Information Returns',
+        url: 'https://www.irs.gov/instructions/i1099gi',
+      },
+      {
+        name: 'IRS Publication 526: Charitable Contributions',
+        url: 'https://www.irs.gov/publications/p526',
+      },
+      {
+        name: 'IRS Publication 1828: Tax Guide for Churches & Religious Organizations',
+        url: 'https://www.irs.gov/pub/irs-pdf/p1828.pdf',
+      },
+      {
+        name: 'IRS Publication 1771: Charitable Contributions — Substantiation and Disclosure Requirements',
+        url: 'https://www.irs.gov/pub/irs-pdf/p1771.pdf',
+      },
+    ],
+    related: [
+      {
+        name: 'Guide: Contribution Statements',
+        to: '/guides/church-contribution-statements-irs-requirements',
+        description: 'What each giving statement must include.',
+      },
+      {
+        name: 'Guide: Form 1099-NEC',
+        to: '/guides/form-1099-nec-for-churches',
+        description: 'Who gets one and the $2,000 threshold.',
+      },
+      {
+        name: 'Guide: Paying Your Pastor',
+        to: '/guides/pastor-pay-minister-housing-allowance-taxes',
+        description: 'Housing allowance, W-2, and SE tax.',
+      },
+    ],
+  },
+
+  // ------------------------------------------------------ do churches pay taxes
+  {
+    slug: 'do-churches-pay-taxes',
+    title: 'Do Churches Pay Taxes? Tax-Exempt Rules | ChurchGeniusPro',
+    metaDescription:
+      'Do churches pay taxes? How church tax exemption works: automatic 501(c)(3) status, no Form 990, unrelated business income, payroll taxes, and what can risk it.',
+    h1: 'Do churches pay taxes? How church tax exemption works',
+    summary:
+      'Mostly not, but not never. A church that meets the 501(c)(3) requirements is exempt from federal income tax automatically, without applying, and does not file an annual Form 990. A church can still owe tax on income from an unrelated business, it has payroll duties for its employees, and it can lose its exemption by breaking the rules that come with it.',
+    datePublished: '2026-12-21',
+    dateModified: '2026-12-21',
+    readingMinutes: 6,
+    sections: [
+      {
+        heading: 'Exempt automatically — no application required',
+        paragraphs: [
+          'IRS Publication 1828 explains that churches meeting the requirements of section 501(c)(3) are automatically treated as tax-exempt and do not need to apply for recognition. Many churches apply anyway, using Form 1023, because an IRS determination letter reassures members, donors, banks, and grant makers that gifts to the church are generally deductible.',
+          'This automatic treatment is for churches. Other religious organizations — a ministry or a religious nonprofit that is not a church — generally must apply, unless their gross receipts are normally $5,000 or less.',
+        ],
+      },
+      {
+        heading: 'No Form 990',
+        paragraphs: [
+          'Most tax-exempt organizations file Form 990, 990-EZ, or 990-N every year. Churches do not have to file any of them. Many still publish an annual financial report for their members, which is good practice, but it is not an IRS filing.',
+        ],
+      },
+      {
+        heading: 'When a church does owe income tax: unrelated business income',
+        paragraphs: [
+          'A church can owe tax on income from a trade or business that it carries on regularly and that is not substantially related to its exempt purpose. If that gross income is $1,000 or more in a year, the church must file Form 990-T. Publication 1828 gives examples such as selling advertising, running a public parking lot, and certain gaming or merchandise sales.',
+          'Some activities are excluded, including work done substantially by volunteers, activities carried on mainly for the convenience of members, and selling donated merchandise — the typical church rummage sale.',
+        ],
+      },
+      {
+        heading: 'Payroll taxes still apply',
+        paragraphs: ['Being tax-exempt does not remove a church’s duties as an employer:'],
+        bullets: [
+          'A church withholds federal income tax from non-minister employees and withholds and pays Social Security and Medicare for them, reported on Form 941.',
+          'Ministers are taxed differently: the church does not withhold or pay Social Security and Medicare on ministerial pay, and the minister pays self-employment tax instead.',
+          'Churches are not liable for federal unemployment tax (FUTA).',
+          'A church that is opposed to Social Security for religious reasons can elect out of FICA for its non-minister employees by filing Form 8274 before its first quarterly employment return is due.',
+        ],
+      },
+      {
+        heading: 'What can put the exemption at risk',
+        paragraphs: ['A 501(c)(3) exemption comes with conditions. Publication 1828 describes several:'],
+        bullets: [
+          'Inurement: the church’s income or assets may not benefit insiders, such as pastors or board members, beyond reasonable pay for their work. The IRS describes this ban as absolute.',
+          'Excess benefit transactions: an insider who receives more than fair value from the church can owe excise taxes, and so can the leaders who approved it.',
+          'Lobbying: trying to influence legislation is allowed only if it is not a substantial part of the church’s activities.',
+          'Political campaigns: the law prohibits churches from participating or intervening in a campaign for or against a candidate for public office.',
+        ],
+      },
+      {
+        heading: 'A note on churches and political campaigns',
+        paragraphs: [
+          'The campaign prohibition, often called the Johnson Amendment, has been in court. In 2025 the IRS proposed a settlement that would have read the rule as not covering a church speaking to its own congregation about candidates during services. In March 2026 a federal district court in Texas declined to approve that settlement and dismissed the case, and the plaintiffs appealed to the Fifth Circuit, where the case was pending as of this guide’s review date.',
+          'The statute itself has not changed. Before your church takes a public position on a candidate, talk with a lawyer who knows exempt-organization law.',
+        ],
+      },
+      {
+        heading: 'IRS audits of churches have extra protections',
+        paragraphs: [
+          'Under section 7611 of the tax code, the IRS may begin a church tax inquiry only when a high-level Treasury official reasonably believes, based on a written statement of facts, that the church may not qualify for exemption or may owe tax on unrelated business income. The church receives written notice and a chance to respond, and an examination generally must be completed within two years.',
+        ],
+      },
+      {
+        heading: 'State and local taxes',
+        paragraphs: [
+          'Federal exemption does not automatically cover state taxes. Property tax exemption for worship buildings and sales tax exemption on purchases are set by each state, often require a separate application, and vary widely. Check with your state revenue department and county assessor.',
+        ],
+      },
+      {
+        heading: 'Keep good records',
+        paragraphs: [
+          'Even without a Form 990, a church needs records that show where its money came from and where it went — both to support its exemption and to answer a donor or auditor. Publication 1828 suggests keeping records of revenue and expenses for at least four years after the related return is filed, and longer for property.',
+          'ChurchGeniusPro keeps that record in one place: gifts by donor, fund, and date; expenses with vendor and receipt; fund balances; and reports your board, members, or accountant can read.',
+        ],
+      },
+    ],
+    sources: [
+      {
+        name: 'IRS Publication 1828: Tax Guide for Churches & Religious Organizations',
+        url: 'https://www.irs.gov/pub/irs-pdf/p1828.pdf',
+      },
+      {
+        name: 'IRS: Instructions for Form 941',
+        url: 'https://www.irs.gov/instructions/i941',
+      },
+      {
+        name: 'Thomson Reuters Checkpoint: Court strikes down proposed settlement in Johnson Amendment case',
+        url: 'https://tax.thomsonreuters.com/news/court-strikes-down-proposed-settlement-in-johnson-amendment-case/',
+      },
+      {
+        name: 'Thomson Reuters Checkpoint: Amicus briefs urge 5th Circuit to resurrect suit challenging Johnson Amendment',
+        url: 'https://tax.thomsonreuters.com/news/amicus-briefs-urge-5th-circuit-to-resurrect-suit-challenging-johnson-amendment/',
+      },
+    ],
+    related: [
+      {
+        name: 'Guide: Fund Accounting',
+        to: '/guides/church-fund-accounting-explained',
+        description: 'Restricted and unrestricted funds, explained.',
+      },
+      {
+        name: 'Guide: Year-End Checklist',
+        to: '/guides/church-year-end-checklist',
+        description: 'Every January deadline in one list.',
+      },
+      {
+        name: 'Church Accounting Software',
+        to: '/church-accounting-software',
+        description: 'Gifts, expenses, and funds in one record.',
+      },
+    ],
+  },
+
 ];
 
 export function getGuide(slug: string): Guide | undefined {
