@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, type ComponentType } from 'react';
 import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import Navbar from './components/layout/Navbar';
+import FeatureTicker from './components/layout/FeatureTicker';
 import Footer from './components/layout/Footer';
 import ChatWidget from './components/ChatWidget';
 import Seo from './components/Seo';
@@ -98,12 +99,84 @@ function PageViews() {
   return null;
 }
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
+/**
+ * Scroll position on navigation:
+ * - a link with a #hash (feature ticker, "/features#giving", …) scrolls to that
+ *   element, waiting for the lazy-loaded page to render it first;
+ * - any other route change starts at the top of the page.
+ */
+function ScrollManager() {
+  const { pathname, hash, key } = useLocation();
+  const prevPath = useRef<string | null>(null);
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-  }, [pathname]);
+    const routeChanged = prevPath.current !== null && prevPath.current !== pathname;
+    prevPath.current = pathname;
+    const toTop = () => window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    if (!hash) {
+      if (routeChanged) toTop();
+      return;
+    }
+    let id = hash.slice(1);
+    try {
+      id = decodeURIComponent(id);
+    } catch {
+      /* keep the raw hash */
+    }
+    if (routeChanged) toTop();
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const behavior: ScrollBehavior = routeChanged || reduceMotion ? ('instant' as ScrollBehavior) : 'smooth';
+    const timers: number[] = [];
+    let cancelled = false;
+    let tries = 0;
+
+    // Stop correcting the position as soon as the visitor scrolls themselves.
+    const stop = () => {
+      cancelled = true;
+    };
+    const userEvents = ['wheel', 'touchstart', 'keydown', 'mousedown'] as const;
+    userEvents.forEach((e) => window.addEventListener(e, stop, { passive: true, once: true }));
+
+    const find = () => {
+      if (cancelled) return;
+      const el = document.getElementById(id);
+      if (!el) {
+        if (++tries < 80) timers.push(window.setTimeout(find, 50));
+        return;
+      }
+      el.scrollIntoView({ behavior, block: 'start' });
+      // Images and reveal animations above the target can still shift it — settle once more.
+      [450, 1100].forEach((ms) =>
+        timers.push(
+          window.setTimeout(() => {
+            if (!cancelled) el.scrollIntoView({ behavior, block: 'start' });
+          }, ms),
+        ),
+      );
+      if (el.hasAttribute('data-anchor-flash')) {
+        el.classList.remove('anchor-flash');
+        timers.push(
+          window.setTimeout(() => el.classList.add('anchor-flash'), 250),
+          window.setTimeout(() => el.classList.remove('anchor-flash'), 3200),
+        );
+      }
+    };
+    find();
+
+    return () => {
+      cancelled = true;
+      timers.forEach((t) => window.clearTimeout(t));
+      userEvents.forEach((e) => window.removeEventListener(e, stop));
+    };
+  }, [pathname, hash, key]);
   return null;
+}
+
+/** Feature banner above the navigation — on every page except the admin dashboard. */
+function TopTicker() {
+  const { pathname } = useLocation();
+  if (pathname.startsWith('/admin')) return null;
+  return <FeatureTicker />;
 }
 
 function PageLoader() {
@@ -144,7 +217,8 @@ export default function App({ pages = lazyPages }: { pages?: PageComponents }) {
       </a>
       <HeadManager />
       <PageViews />
-      <ScrollToTop />
+      <ScrollManager />
+      <TopTicker />
       <Navbar />
       <main id="main" className="flex-1">
         <Suspense fallback={<PageLoader />}>

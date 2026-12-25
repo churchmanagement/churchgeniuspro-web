@@ -14,7 +14,7 @@ const points = [
 
 export default function PastorsCornerShowcase() {
   return (
-    <section id="pastors-corner" className="bg-gradient-to-b from-white to-slate-50 py-16 sm:py-20">
+    <section id="pastors-corner" className="scroll-mt-20 bg-gradient-to-b from-white to-slate-50 py-16 sm:py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,1fr)_320px] lg:px-8">
         <Reveal>
           <span className="inline-flex items-center gap-2 rounded-full bg-brand-50 px-3 py-1 text-sm font-semibold text-brand-700">

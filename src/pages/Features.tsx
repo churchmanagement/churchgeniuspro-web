@@ -5,6 +5,7 @@ import { SectionHeading, Reveal } from '../components/ui/Section';
 import CTASection from '../components/ui/CTASection';
 import GooglePlayBadge from '../components/ui/GooglePlayBadge';
 import { featureCategories } from '../data/features';
+import { featureAnchor } from '../lib/anchors';
 
 export default function Features() {
   return (
@@ -82,7 +83,11 @@ export default function Features() {
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {cat.features.map((f, i) => (
                 <Reveal key={f.title} delay={(i % 3) * 0.08}>
-                  <div className="card group h-full">
+                  <div
+                    id={featureAnchor(f.title)}
+                    data-anchor-flash
+                    className="card group h-full scroll-mt-28"
+                  >
                     <span
                       className={`flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br ${cat.gradient} text-white transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3`}
                     >

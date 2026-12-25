@@ -1,5 +1,7 @@
 import type { LucideIcon } from 'lucide-react';
 import {
+  Globe,
+  PanelLeft,
   Users,
   Heart,
   Landmark,
@@ -430,6 +432,12 @@ export const featureCategories: FeatureCategory[] = [
         description:
           'Collect prayer requests, assign them to your prayer team, and track how each one is being lifted up — so no request goes unanswered.',
       },
+      {
+        icon: Globe,
+        title: 'Outreach & Missions',
+        description:
+          'Keep track of your church’s outreach and mission work — food, financial help, housing support, prison and recovery ministries — and record what was distributed, without storing sensitive personal details.',
+      },
     ],
   },
   {
@@ -501,6 +509,12 @@ export const featureCategories: FeatureCategory[] = [
         title: 'Larger Text & Easier Reading',
         description:
           'Choose Standard, Large, or Larger text on each device, with clearer contrast and keyboard-friendly screens throughout.',
+      },
+      {
+        icon: PanelLeft,
+        title: 'Customize Your Menu',
+        description:
+          'Staff can hide the side-menu sections and pages they never use and bring them back at any time. Each person’s menu follows them across devices, and permissions stay exactly as they are.',
       },
     ],
   },

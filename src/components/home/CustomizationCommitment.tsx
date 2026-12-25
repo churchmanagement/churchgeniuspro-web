@@ -27,7 +27,7 @@ const steps = [
 
 export default function CustomizationCommitment() {
   return (
-    <section id="your-needs" className="section">
+    <section id="your-needs" className="section scroll-mt-20">
       <div className="container-page">
         <Reveal>
           <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand-600 via-brand-600 to-plum-600 p-[1px] shadow-xl shadow-brand-600/10">

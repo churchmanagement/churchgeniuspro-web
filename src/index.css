@@ -171,3 +171,118 @@ h3,
 .swiper-pagination-bullet-active {
   background: linear-gradient(to right, #7c3a57, #a4557c);
 }
+
+/* ── Feature ticker (top-of-page banner, components/layout/FeatureTicker.tsx) ── */
+@keyframes ticker-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes ticker-glint {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+@keyframes ticker-twinkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.25) rotate(18deg);
+    opacity: 0.75;
+  }
+}
+@keyframes anchor-flash {
+  0% {
+    box-shadow: 0 0 0 0 rgba(233, 162, 59, 0);
+  }
+  18%,
+  60% {
+    box-shadow:
+      0 0 0 3px rgba(233, 162, 59, 0.9),
+      0 18px 40px -12px rgba(124, 58, 87, 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(233, 162, 59, 0);
+  }
+}
+
+.ticker-viewport {
+  overflow: hidden;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 28px, #000 calc(100% - 28px), transparent);
+}
+.ticker-viewport::-webkit-scrollbar {
+  display: none;
+}
+.ticker-track {
+  animation: ticker-scroll var(--ticker-duration, 110s) linear infinite;
+  will-change: transform;
+}
+.feature-ticker[data-paused] .ticker-track {
+  animation-play-state: paused;
+}
+@media (hover: hover) {
+  .ticker-viewport:hover .ticker-track {
+    animation-play-state: paused;
+  }
+}
+/* Keyboard users: stop the motion and let the browser bring the focused link into view. */
+.ticker-viewport:has(:focus-visible) {
+  overflow-x: auto;
+}
+.ticker-viewport:has(:focus-visible) .ticker-track {
+  animation: none;
+}
+.ticker-link:focus-visible .ticker-label,
+.ticker-link:hover .ticker-label {
+  text-decoration: underline;
+  text-decoration-color: rgba(245, 197, 111, 0.7);
+  text-underline-offset: 4px;
+}
+.ticker-glint {
+  background: linear-gradient(
+    90deg,
+    rgba(233, 162, 59, 0.35) 0%,
+    rgba(233, 162, 59, 0.35) 40%,
+    #fcefd3 50%,
+    rgba(233, 162, 59, 0.35) 60%,
+    rgba(233, 162, 59, 0.35) 100%
+  );
+  background-size: 300% 100%;
+  animation: ticker-glint 7s linear infinite;
+}
+.ticker-twinkle {
+  animation: ticker-twinkle 2.4s ease-in-out infinite;
+}
+/* Brief gold ring on the feature card a ticker link lands on. */
+.anchor-flash {
+  animation: anchor-flash 2.6s ease-out 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track,
+  .ticker-glint,
+  .ticker-twinkle,
+  .anchor-flash {
+    animation: none;
+  }
+  .ticker-viewport {
+    overflow-x: auto;
+  }
+  .ticker-track > ul[aria-hidden] {
+    display: none;
+  }
+  .ticker-toggle {
+    display: none;
+  }
+}
